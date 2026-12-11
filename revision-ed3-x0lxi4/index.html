@@ -3313,6 +3313,7 @@ window.ctcIr = function(t, extra){
 
     <div class="pas" id="pasatiempos" aria-labelledby="pas-titulo">
       <div class="pas-cab"><span class="kicker">Pasatiempos del periódico</span><h2 id="pas-titulo">Todo sale <em>de esta edición</em></h2><p>Las respuestas están en el periódico: el simulacro, la novena, el Comité, el X15, las medias y el pueblo.</p></div>
+      <div class="pas-solo-pc"><b>Los pasatiempos se juegan en el computador</b><p>El crucigrama, la sopa de letras y los demás pasatiempos necesitan pantalla grande. Ábralos desde un computador o, en el celular, active en el menú del navegador la opción <em>Sitio de escritorio</em> (en iPhone: botón <em>aA</em> → <em>Solicitar sitio web de escritorio</em>).</p></div>
       <div class="pas-tabs" role="tablist"><button type="button" role="tab" aria-selected="true" data-p="cru">Crucigrama gigante</button><button type="button" role="tab" aria-selected="false" data-p="sopa">Sopa de letras</button><button type="button" role="tab" aria-selected="false" data-p="pal" class="nuevo-p">Palabra del día</button><button type="button" role="tab" aria-selected="false" data-p="mem" class="nuevo-p">Memoria</button><button type="button" role="tab" aria-selected="false" data-p="sud" class="nuevo-p">Sudoku</button><button type="button" role="tab" aria-selected="false" data-p="rom" class="nuevo-p">Rompecabezas</button><button type="button" role="tab" aria-selected="false" data-p="triv">¿Cuánto sabe de CTC?</button></div>
       <div class="pas-panel" data-p="cru">
         <div class="cru">
@@ -3393,58 +3394,7 @@ window.ctcIr = function(t, extra){
 
 <!-- ===================== FOOTER ===================== -->
 <!-- ===================== EL BUZÓN ===================== -->
-<section class="buzon" id="buzon" hidden aria-labelledby="buzon-titulo">
-  <div class="wrap buzon-caja">
-    <div class="buzon-arte" aria-hidden="true">
-      <svg viewBox="0 0 220 220" class="buzon-svg">
-        <defs>
-          <linearGradient id="bzMadera" x1="0" x2="0" y1="0" y2="1"><stop offset="0" stop-color="#5A3A22"/><stop offset="1" stop-color="#3A2414"/></linearGradient>
-          <linearGradient id="bzCaja" x1="0" x2="1"><stop offset="0" stop-color="#1B2C4A"/><stop offset=".55" stop-color="#27406A"/><stop offset="1" stop-color="#15243E"/></linearGradient>
-          <radialGradient id="bzLuz" cx="50%" cy="50%" r="50%"><stop offset="0" stop-color="#FFC266" stop-opacity=".55"/><stop offset="1" stop-color="#FFC266" stop-opacity="0"/></radialGradient>
-        </defs>
-        <circle class="bz-halo" cx="110" cy="96" r="92" fill="url(#bzLuz)"/>
-        <rect x="102" y="120" width="16" height="86" rx="2" fill="url(#bzMadera)"/>
-        <path d="M58 120 L58 78 C58 52 80 38 110 38 C140 38 162 52 162 78 L162 120 Z" fill="url(#bzCaja)" stroke="#0E1A2E" stroke-width="2"/>
-        <path d="M58 78 C58 52 80 38 110 38 C140 38 162 52 162 78" fill="none" stroke="#3E5F92" stroke-width="2" opacity=".6"/>
-        <rect x="82" y="72" width="56" height="7" rx="3.5" fill="#0A1222"/>
-        <rect class="bz-carta" x="88" y="66" width="44" height="28" rx="2" fill="#FAF3E3" stroke="#C9B894"/>
-        <path class="bz-carta-sobre" d="M88 66 L110 82 L132 66" fill="none" stroke="#C9B894" stroke-width="1.4"/>
-        <rect x="158" y="70" width="4" height="34" fill="#6A4A1E"/>
-        <path class="bz-bandera" d="M162 70 L184 74 L162 82 Z" fill="#A8322A"/>
-        <text x="110" y="108" text-anchor="middle" font-family="Georgia,serif" font-size="11" fill="#C9D6EC" letter-spacing="2">CTC</text>
-        <g class="bz-murci" fill="#140C22"><path d="M0 0 C-6 -6 -14 -6 -20 0 C-15 -1 -12 2 -10 5 C-8 1 -4 0 0 3 C4 0 8 1 10 5 C12 2 15 -1 20 0 C14 -6 6 -6 0 0 Z"/><circle cx="0" cy="1" r="3"/></g>
-      </svg>
-    </div>
-    <div class="buzon-texto">
-      <span class="kicker">El buzón</span>
-      <h2 id="buzon-titulo">¿Qué quiere ver en la próxima edición?</h2>
-      <p class="buzon-sub">Una historia de su área, un compañero que merece una nota, una pregunta que nadie ha respondido. Escríbala aquí y llega directo a quienes hacen el periódico.</p>
-      <form class="buzon-form" novalidate>
-        <label class="bz-campo"><span>Su idea</span>
-          <textarea name="texto" rows="4" maxlength="600" required placeholder="Me gustaría leer sobre…"></textarea>
-          <em class="bz-cuenta">0 / 600</em>
-        </label>
-        <div class="bz-fila">
-          <label class="bz-campo"><span>Área <i>(opcional)</i></span>
-            <select name="area">
-              <option value="">Prefiero no decir</option>
-              <option>Operaciones y flota</option><option>Conductores</option><option>Mantenimiento</option>
-              <option>HSEQ</option><option>Talento Humano</option><option>Administrativa y financiera</option><option>Otra</option>
-            </select>
-          </label>
-          <label class="bz-campo"><span>Nombre <i>(opcional)</i></span>
-            <input name="nombre" maxlength="60" autocomplete="off" placeholder="Puede dejarlo en blanco">
-          </label>
-        </div>
-        <div class="bz-acciones">
-          <button type="submit" class="bz-enviar">Echar al buzón</button>
-          <p class="bz-estado" role="status" aria-live="polite"></p>
-        </div>
-        <p class="bz-privado">Solo el equipo del periódico lee lo que llega al buzón.</p>
-      </form>
-    </div>
-  </div>
-</section>
+
 
 
 <!-- ===================== EL PUEBLO DE FIN DE AÑO (3D, desde el vagón) ===================== -->
@@ -13471,6 +13421,9 @@ a.luces-ficha span{text-decoration:underline;text-decoration-color:rgba(242,193,
 .conv-mesa .conv-ancha{width:min(98%,1000px)}
 .conv-mesa .conv-v img{transform-origin:50% 50%;will-change:transform}
 .conv-mesa .conv-v.al-frente{box-shadow:0 30px 60px -20px rgba(19,40,75,.6),0 0 0 3px #fff,0 0 0 6px #F2C230}
+/* cel: la viñeta del frente no cambia de sombra (repintar una sombra grande en cada cambio se notaba) y la foto no se mueve por dentro */
+.conv-tira.liviana .conv-mesa .conv-v,.conv-tira.liviana .conv-mesa .conv-v.al-frente{box-shadow:0 0 0 3px #fff,0 0 0 5px rgba(242,194,48,.85),0 18px 30px -18px rgba(19,40,75,.55)}
+.conv-tira.liviana .conv-mesa .conv-v img{will-change:auto;transform:none !important}
 .conv-pasos{display:flex;align-items:center;gap:6px;padding:12px 0 18px}
 .conv-pasos i{width:26px;height:5px;border-radius:3px;background:rgba(19,40,75,.18);transition:background .3s}
 .conv-pasos i.on{background:#1A56C4}
@@ -13720,6 +13673,12 @@ html.oro .g-foco.on{--c:#F3C969 !important;--h:rgba(243,201,105,.7) !important}
 @keyframes vela-tiembla{0%{filter:brightness(.6)}20%{filter:brightness(1.05)}40%{filter:brightness(.7)}60%{filter:brightness(1)}80%{filter:brightness(.8)}100%{filter:brightness(.82)}}
 .cine-video,.tr-video,.anio-video,.cr-video,.luces-video,.luces-arbol,.adv-video,.nov-agua{transform:translateZ(0) /* capa propia: el navegador no repinta lo demás */;backface-visibility:hidden}
 </style>
+
+/* cel: el humo liviano. El video sin filtro (lo oscurece el fondo negro) y las palabras como capas propias que solo cambian de opacidad y tamaño */
+.tr-liviano .tr-marco{background:#000}
+.tr-liviano .tr-video{filter:none}
+.tr-liviano .tr-video.vid-on{opacity:.72}
+.tr-liviano .tr-nov,.tr-liviano .tr-dic{will-change:opacity,transform}
 
 <style id="ed3-luces-css">
 /* ===================== bombillos de verdad: vidrio, filamento, halo y luz que cae sobre la página ===================== */
@@ -15412,7 +15371,7 @@ window.CTC_NOEL2 = true; /* el Papá Noel nuevo (noel.js) reemplaza al de vivo.j
     'Antes de parquear, mire alrededor del vehículo: niños, mascotas y objetos no siempre se ven desde la cabina.',
     'Si viaja en temporada, salga descansado. La fatiga se parece mucho al sueño.',
     'Pregunta para el descanso: ¿cuántas sedes tiene CTC? Respuesta: Madrid y Bogotá.',
-    'Ventana de la gente: en el buzón del periódico puede dejar lo que le gustaría leer en la próxima edición.',
+    'Ventana de la gente: si tiene una idea para la próxima edición, cuéntesela a Talento Humano.',
     'Revise el botiquín del vehículo. Si algo se venció, este es el día de cambiarlo.',
     'Los festivos traen más carros en la vía. Más distancia, menos velocidad.',
     'Empieza la novena. Más abajo, en este periódico, se enciende la primera vela.',
@@ -15537,6 +15496,8 @@ window.CTC_NOEL2 = true; /* el Papá Noel nuevo (noel.js) reemplaza al de vivo.j
     var vivo = !quieto && 'IntersectionObserver' in window;
     /* 1. LA HISTORIETA COMO PELÍCULA: la tira se queda quieta en pantalla y, al bajar, cada viñeta entra, se acerca y sale (la cámara recorre el dibujo) */
     var V = [], stage = null, pasos = null, cuenta = null, NV = 0;
+    var lento = !!(window.matchMedia && matchMedia('(pointer:coarse)').matches);   /* cel/tablet: versión liviana */
+    if (lento && tira) tira.classList.add('liviana');
     if (vivo && tira){
       tira.classList.add('vivo');
       stage = document.createElement('div'); stage.className = 'conv-escena';
@@ -15550,44 +15511,48 @@ window.CTC_NOEL2 = true; /* el Papá Noel nuevo (noel.js) reemplaza al de vivo.j
       stage.appendChild(pasos); tira.appendChild(stage);
       tira.style.height = 'calc(' + (NV * 70) + 'vh + 100vh)';
     }
-    var pAnt = -1;
+    var pAnt = -1, kAnt = -1;
     function pintaTira(){
       var r = tira.getBoundingClientRect(), vh = innerHeight, rec = Math.max(1, r.height - vh);
       var P0 = Math.max(0, Math.min(NV - 1, (-r.top) / rec * (NV - 0.4))), k0 = Math.floor(P0), f0 = P0 - k0;
       var g0 = f0 < 0.45 ? 0 : (f0 - 0.45) / 0.55; g0 = g0 * g0 * (3 - 2 * g0);      /* cada viñeta se queda quieta un rato y luego cambia */
       var P = Math.min(NV - 1, k0 + g0);
       if (Math.abs(P - pAnt) < 0.002) return; pAnt = P;
+      /* solo se escribe lo que cambió (en el cel cada escritura de estilo cuesta): las viñetas que no se ven no se tocan */
       V.forEach(function(v, i){
         var d = P - i, ad = Math.abs(d), op = d < 0 ? 1 + d * 1.7 : 1 - d * 1.7, ty, sc, ro;
         if (d < 0){ ty = -d * 62; sc = .86 + .14 * (1 + d); ro = d * (i % 2 ? 3 : -3); } else { ty = -d * 30; sc = 1 - d * .1; ro = d * (i % 2 ? -2 : 2); }
         op = Math.max(0, Math.min(1, op));
-        v.f.style.opacity = op.toFixed(3); v.f.style.visibility = op <= 0.01 ? 'hidden' : '';
+        var oculta = op <= 0.01;
+        if (oculta){ if (v.oc !== 1){ v.oc = 1; v.f.style.visibility = 'hidden'; v.f.style.opacity = '0'; v.op = '0'; } return; }
+        if (v.oc !== 0){ v.oc = 0; v.f.style.visibility = ''; }
+        var os = op.toFixed(3); if (os !== v.op){ v.op = os; v.f.style.opacity = os; }
         v.f.style.transform = 'translate3d(-50%,calc(-50% + ' + ty.toFixed(2) + '%),0) scale(' + sc.toFixed(4) + ') rotate(' + ro.toFixed(2) + 'deg)';
-        v.f.style.zIndex = 10 - Math.round(ad * 2);
-        if (v.im) v.im.style.transform = 'scale(' + (1.06 - .04 * Math.max(0, Math.min(1, 1 - ad))).toFixed(4) + ') translate3d(' + (-d * 3).toFixed(2) + '%,0,0)';
-        v.f.classList.toggle('al-frente', ad < .35);
+        var z = 10 - Math.round(ad * 2); if (z !== v.z){ v.z = z; v.f.style.zIndex = z; }
+        if (v.im && !lento) v.im.style.transform = 'scale(' + (1.06 - .04 * Math.max(0, Math.min(1, 1 - ad))).toFixed(4) + ') translate3d(' + (-d * 3).toFixed(2) + '%,0,0)';
+        var fr = ad < .35; if (fr !== v.fr){ v.fr = fr; v.f.classList.toggle('al-frente', fr); }
       });
       var k = Math.round(P);
-      Array.prototype.forEach.call(pasos.children, function(x, j){ if (x.tagName === 'I') x.classList.toggle('on', j <= k); });
-      cuenta.textContent = 'Viñeta ' + (k + 1) + ' de ' + NV;
+      if (k !== kAnt){ kAnt = k;
+        Array.prototype.forEach.call(pasos.children, function(x, j){ if (x.tagName === 'I') x.classList.toggle('on', j <= k); });
+        cuenta.textContent = 'Viñeta ' + (k + 1) + ' de ' + NV; }
     }
     /* 2. LA RED: detrás de toda la sección, puntos (personas) que se van uniendo a medida que se lee: "tejemos una red constante de interacciones humanas" */
     var red = null, rg = null, N = [], W = 0, H = 0, visible = false, rafR = 0, tR = 0, prog = 0;
-    var lento = !!(window.matchMedia && matchMedia('(pointer:coarse)').matches);
     if (vivo){
       red = document.createElement('canvas'); red.className = 'conv-red'; red.setAttribute('aria-hidden', 'true'); sec.insertBefore(red, sec.firstChild); rg = red.getContext('2d');
       var nn = lento ? 22 : 38;
       for (var j = 0; j < nn; j++) N.push({ x:Math.random(), y:Math.random(), vx:(Math.random() - .5) * .00012, vy:(Math.random() - .5) * .00012, r:2 + Math.random() * 2.5, c:Math.random() < .25 ? 1 : 0 });
     }
-    function mideRed(){ if (!red) return; W = red.clientWidth; H = red.clientHeight; red.width = W; red.height = H; }
+    function mideRed(){ if (!red) return; W = red.clientWidth; H = red.clientHeight; var K = lento ? .5 : 1; red.width = Math.round(W * K); red.height = Math.round(H * K); rg.setTransform(K, 0, 0, K, 0, 0); }
     function pintaRed(t){
       rafR = 0; if (!visible || document.hidden || document.documentElement.classList.contains('apagon')) return;
-      rafR = RAF(pintaRed); if (lento && t - tR < 33) return; tR = t;
+      rafR = RAF(pintaRed); if (lento && t - tR < 48) return; tR = t;
       var r = sec.getBoundingClientRect(); prog = Math.max(0, Math.min(1, -r.top / Math.max(1, r.height - innerHeight)));
       var umbral = (0.12 + prog * 0.16) * Math.min(W, 900), par = (r.top % 2000) * 0.02;
       rg.clearRect(0, 0, W, H);
       N.forEach(function(n){ n.x += n.vx * 16; n.y += n.vy * 16; if (n.x < 0 || n.x > 1) n.vx *= -1; if (n.y < 0 || n.y > 1) n.vy *= -1; n.px = n.x * W; n.py = ((n.y * H + par) % H + H) % H; });
-      rg.lineWidth = 1;
+      rg.lineWidth = lento ? 1.4 : 1;
       for (var a = 0; a < N.length; a++) for (var b = a + 1; b < N.length; b++){
         var dx = N[a].px - N[b].px, dy = N[a].py - N[b].py, d = Math.sqrt(dx * dx + dy * dy); if (d > umbral) continue;
         var al = (1 - d / umbral) * (.18 + prog * .22); rg.strokeStyle = (N[a].c || N[b].c) ? 'rgba(226,160,30,' + al.toFixed(3) + ')' : 'rgba(26,86,196,' + al.toFixed(3) + ')';
@@ -16242,8 +16207,13 @@ window.ctcIntro3D = function(caja, DUR, cierra, conTexto){
         desplazamiento, se aparta del dedo y se acumula sobre títulos y tarjetas.
      ===================================================================== */
   var chispas = [];
+  /* el confeti de colores es solo de Cumpleaños: cualquier otro destello sale dorado, crema o blanco */
+  var ORO = ['#FFE7A8', '#FFD27A', '#FFFFFF', '#F6E7C8'];
+  function aOro(c){ var m = /^#([0-9a-f]{2})([0-9a-f]{2})([0-9a-f]{2})$/i.exec(c || ''); if (!m) return c;
+    var r = parseInt(m[1], 16), g = parseInt(m[2], 16), b = parseInt(m[3], 16);
+    return (r > 225 && g > 175 && b > 110 && r >= g && g >= b - 30) ? c : ORO[Math.floor(Math.random() * ORO.length)]; }
   window.ctcChispa = function(x, y, c, n, fuerza){
-    if (quieto) return;
+    if (quieto) return; c = aOro(c);
     for (var i = 0; i < (n || 1); i++){
       var a = Math.random() * Math.PI * 2, v = (fuerza || 1) * (0.5 + Math.random() * 2.2);
       chispas.push({ x:x, y:y, vx:Math.cos(a) * v, vy:Math.sin(a) * v - (fuerza ? 1.2 : 0), v:1, c:c || '#FFE7A8', r:1 + Math.random() * 1.8 });
@@ -16528,7 +16498,7 @@ window.ctcIntro3D = function(caja, DUR, cierra, conTexto){
       g.restore();
       if (!estallo && k > 1.35){
         estallo = true;
-        for (var s = 0; s < 90; s++){ var an = Math.random() * 6.283, vv = 1 + Math.random() * 5; chisp.push({ x:cx, y:cy + R + 10, vx:Math.cos(an) * vv, vy:Math.sin(an) * vv - 1, v:1, c:COLORES[s % 5] }); }
+        for (var s = 0; s < 90; s++){ var an = Math.random() * 6.283, vv = 1 + Math.random() * 5; chisp.push({ x:cx, y:cy + R + 10, vx:Math.cos(an) * vv, vy:Math.sin(an) * vv - 1, v:1, c:ORO[s % 4] }); }
         caja.classList.add('texto');
       }
       for (var c = chisp.length - 1; c >= 0; c--){
@@ -17022,7 +16992,7 @@ window.ctcIntro3D = function(caja, DUR, cierra, conTexto){
         todos, ve el periódico en oro.
      ===================================================================== */
   (function(){
-    var LUGAR = [['#simulacro',91,8],['#medias',4,92],['#buzon',94,30],['#variedades',4,40],['#seguridad',92,12],['#cumple',6,20],
+    var LUGAR = [['#simulacro',91,8],['#medias',4,92],['#combustible',95,30],['#variedades',4,40],['#seguridad',92,12],['#cumple',6,20],
                  ['#gente',95,55],['#luces',93,12],['#musical',7,82],['#adviento',95,94],['#novena',8,18],['#juegos',93,6]];
     var MSJ = ['Bienvenida la temporada: que la última ruta del año termine en casa.','Un dato: la flota de CTC está en Madrid, Cundinamarca.',
       'Pista: el Adviento abre una ventana nueva cada día de diciembre.','Antes de salir: llantas, luces, frenos. Siempre.',
@@ -17447,8 +17417,36 @@ window.ctcIntro3D = function(caja, DUR, cierra, conTexto){
     var viaje = $('.tr-viaje', sec), v = $('.tr-video', sec), nov = $('.tr-nov', sec), dic = $('.tr-dic', sec), bajo = $('.tr-bajo', sec);
     var dur = 0, pedido = false, alto = 1, arriba = 0, dest = 0, act = 0, pulso = 0;
     function mide(){ alto = Math.max(1, viaje.offsetHeight - innerHeight); arriba = viaje.getBoundingClientRect().top + pageYOffset; }
+    /* cel: el humo va liviano. Nada de desenfoques ni espaciado que cambian en cada cuadro (obligan a redibujar letras enormes)
+       y el video se REPRODUCE hacia adelante a la velocidad del dedo en vez de buscar cuadro por cuadro (eso daba saltos). */
+    var tactilH = !!(window.matchMedia && matchMedia('(pointer:coarse)').matches);
+    if (tactilH){ sec.classList.add('tr-liviano'); dic.style.filter = 'none'; }
+    var objH = null, persH = 0, rateH = 1, tRH = 0;
+    function llevaH(t){ objH = t; if (!persH) persH = requestAnimationFrame(sigueH); }
+    function sigueH(ts){
+      persH = 0; if (!dur || v.readyState < 2 || objH == null) return;
+      var dif = objH - v.currentTime;
+      if (dif > 1 && !v.seeking){ try{ v.currentTime = Math.max(0, objH - 0.2); }catch(e){} persH = requestAnimationFrame(sigueH); return; }
+      if (dif > 0.06){
+        var r = Math.max(0.5, Math.min(3, Math.round(dif * 2.6 * 4) / 4));
+        if (Math.abs(r - rateH) > 0.01 && ts - tRH > 160){ tRH = ts; rateH = r; try{ v.playbackRate = r; }catch(e){} }
+        if (v.paused){ var pp = v.play(); if (pp && pp.catch) pp.catch(function(){}); }
+        persH = requestAnimationFrame(sigueH); return;
+      }
+      if (!v.paused) v.pause();
+      if (dif < -0.08) busca(v, objH);
+    }
     function pinta(p){
       var a = seg(p, 0.18, 0.5), b = seg(p, 0.42, 0.72);
+      if (tactilH){
+        nov.style.opacity = (1 - io(a)).toFixed(3);
+        nov.style.transform = 'translate3d(0,-50%,0) scale(' + (1 + a * 0.18).toFixed(3) + ')';
+        dic.style.opacity = io(b).toFixed(3);
+        dic.style.transform = 'translate3d(0,-50%,0) scale(' + (0.88 + io(b) * 0.12).toFixed(3) + ')';
+        bajo.style.opacity = seg(p, 0.7, 0.85).toFixed(3);
+        if (dur) busca(v, Math.min(dur - 0.05, p * dur * 0.55));
+        return;
+      }
       nov.style.opacity = (1 - io(a)).toFixed(3);
       nov.style.filter = 'blur(' + (a * 26).toFixed(1) + 'px)';
       nov.style.letterSpacing = (0.01 + a * 0.35).toFixed(3) + 'em';
@@ -17951,7 +17949,7 @@ window.ctcIntro3D = function(caja, DUR, cierra, conTexto){
   'use strict';
   var raiz = document.documentElement;
   if (!raiz.classList.contains('navidad')) return;
-  var SECC = '#simulacro,#anio,#via,#seguridad,#combustible,#gente,#convivencia,#familia,#trans,#luces,#cumple,#globo,#musical,#adviento,#novena,#variedades,#juegos,#buzon,#creditos,.foot';
+  var SECC = '#simulacro,#anio,#via,#seguridad,#combustible,#gente,#convivencia,#familia,#trans,#luces,#cumple,#globo,#musical,#adviento,#novena,#variedades,#juegos,#creditos,.foot';
   var movil = innerWidth < 760;
   var TW = movil ? 150 : 236, TH = 64, D = 2;
   function azar(sem){ return function(){ sem |= 0; sem = sem + 0x6D2B79F5 | 0; var t = Math.imul(sem ^ sem >>> 15, 1 | sem); t = t + Math.imul(t ^ t >>> 7, 61 | t) ^ t; return ((t ^ t >>> 14) >>> 0) / 4294967296; }; }
@@ -18216,7 +18214,6 @@ window.ctcIntro3D = function(caja, DUR, cierra, conTexto){
     ['adviento', 'Adviento', 'Adviento CTC', '#C41E2A', 'rombos', 'campana'],
     ['novena', 'Novena', 'Novena de aguinaldos', '#1F5A43', 'copos', 'estrella'],
     ['juegos', 'Juegos', 'Sala de juegos', '#1A3463', 'rayas', 'regalo'],
-    ['buzon', 'Buzón', '¿Qué quiere ver en la próxima edición?', '#7E0F1B', 'rombos', 'carta'],
     ['pueblo', 'Pueblo', 'El pueblo de fin de año', '#1F5A43', 'copos', 'estrella']
   ].filter(function(m){ return document.getElementById(m[0]); });
 
@@ -19392,7 +19389,7 @@ html.en-viaje{overflow-x:hidden;background:#0B1424 !important}
   /* DOS PELÍCULAS. El trayecto (three.js, el mismo mundo de la portada: bosque, lago helado, el convoy CTC por la carretera,
      el puente, el túnel y un pueblito en el valle) es el viaje de todas las medias. La media del pueblo es otra cosa: el viaje
      completo por el mundo de Blender, desde la estación de los niños hasta el andén del pueblo en fiesta. */
-  var PEL_SEC = ['simulacro', 'seguridad', 'combustible', 'gente', 'convivencia', 'familia', 'trans', 'luces', 'cumple', 'musical', 'adviento', 'novena', 'variedades', 'juegos', 'buzon', 'pueblo'];
+  var PEL_SEC = ['simulacro', 'seguridad', 'combustible', 'gente', 'convivencia', 'familia', 'trans', 'luces', 'cumple', 'musical', 'adviento', 'novena', 'variedades', 'juegos', 'pueblo'];
   /* paradas del trayecto: momentos de la película con buena vista (nunca en el puente, el túnel ni con el convoy en marcha) */
   var PARADAS = [5, 10, 15, 20, 25, 29, 33, 53, 60, 71, 76, 81, 86, 91, 97];
   function pelPuede(base){ var t = document.createElement('video'); return t.canPlayType && t.canPlayType('video/mp4; codecs="avc1.42E01E"') ? base + '.mp4' : base + '.webm'; }
@@ -19603,7 +19600,7 @@ html.en-viaje{overflow-x:hidden;background:#0B1424 !important}
   function sinus(t){ return 0.5 - 0.5 * Math.cos(Math.PI * t); }
   var EST = [];
   function estaciones(y0, y1, off){
-    var EL = [], ids = ['simulacro', 'seguridad', 'combustible', 'gente', 'convivencia', 'familia', 'trans', 'luces', 'cumple', 'musical', 'adviento', 'novena', 'variedades', 'juegos', 'buzon', 'pueblo'], L = [];
+    var EL = [], ids = ['simulacro', 'seguridad', 'combustible', 'gente', 'convivencia', 'familia', 'trans', 'luces', 'cumple', 'musical', 'adviento', 'novena', 'variedades', 'juegos', 'pueblo'], L = [];
     ids.forEach(function(id){ var e = document.getElementById(id); if (!e) return; var y = e.getBoundingClientRect().top + pageYOffset - off; if ((y1 > y0 && y > y0 + 200 && y < y1 - 200) || (y1 < y0 && y < y0 - 200 && y > y1 + 200)){ L.push(y); EL.push({ y:y, el:e }); } });
     L.sort(function(a, b){ return y1 > y0 ? a - b : b - a; }); EL.sort(function(a, b){ return y1 > y0 ? a.y - b.y : b.y - a.y; });
     if (L.length > 3){ var k = [], ke = []; for (var i = 0; i < 3; i++){ k.push(L[Math.round(i * (L.length - 1) / 2)]); ke.push(EL[Math.round(i * (L.length - 1) / 2)]); } L = k; EL = ke; }
@@ -20586,6 +20583,16 @@ html.en-viaje{overflow-x:hidden;background:#0B1424 !important}
 body.sala-abierta .interruptor,body.sala-abierta .it-son,body.sala-abierta .it-pista,body.sala-abierta .vi-arriba{display:none !important}
 /* ---------- los pasatiempos ---------- */
 .pas{margin:clamp(30px,5vw,60px) 0 30px}
+/* cel: los pasatiempos son solo para computador (con "Sitio de escritorio" el navegador del cel también los muestra) */
+.pas-solo-pc{display:none}
+@media(max-width:760px){
+  .pas > :not(.pas-cab):not(.pas-solo-pc){display:none !important}
+  .pas-cab p{display:none}
+  .pas-solo-pc{display:block;margin:14px auto 0;max-width:520px;padding:18px 18px 16px;border-radius:16px;background:rgba(255,255,255,.06);border:1px solid rgba(242,193,78,.45);color:#F4EEDD;text-align:center}
+  .pas-solo-pc b{display:block;font-family:var(--serif);font-size:21px;line-height:1.2;color:#FFE3A6;margin-bottom:8px}
+  .pas-solo-pc p{margin:0;font-family:var(--serif);font-size:16px;line-height:1.5;color:#E6E0D2}
+  .pas-solo-pc em{font-style:normal;font-weight:700;color:#FFD27A}
+}
 .pas-cab{text-align:center;max-width:720px;margin:0 auto 18px}
 .pas-cab .kicker{color:#7CE08A !important}
 .pas-cab h2{font-family:var(--serif);font-size:clamp(30px,4vw,46px);color:#fff;margin:6px 0 8px}
@@ -20744,9 +20751,12 @@ body.sala-abierta .interruptor,body.sala-abierta .it-son,body.sala-abierta .it-p
     if (!sel) return; var p = PAL[sel.pal];
     for (var i = 0; i < p.w.length; i++) celdas[kDe(p, i)].el.classList.add(i === sel.i ? 'sel' : 'palabra');
     p.li.classList.add('act'); barraN.textContent = p.n + (p.d ? ' Vertical' : ' Horizontal'); barraP.textContent = p.p + ' (' + p.w.length + ' letras)';
-    if (foco){ try{ tecla.focus({ preventScroll:true }); }catch(e){ tecla.focus(); }
-      var el = celdas[kDe(p, sel.i)].el, zona = grid.parentNode, b = el.getBoundingClientRect(), z = zona.getBoundingClientRect();
-      if (b.left < z.left + 10 || b.right > z.right - 10) zona.scrollLeft += b.left - z.left - z.width / 2; }
+    if (foco){ try{ tecla.focus({ preventScroll:true }); }catch(e){ tecla.focus(); } }
+    var el = celdas[kDe(p, sel.i)].el, zona = grid.parentNode, b = el.getBoundingClientRect(), z = zona.getBoundingClientRect();
+    if (b.left < z.left + 10 || b.right > z.right - 10) zona.scrollLeft += b.left + b.width / 2 - z.left - z.width / 2;
+    if (innerWidth <= 760){   /* cel: que la casilla no quede debajo de la pista ni del teclado */
+      var vv = window.visualViewport, alto = vv ? vv.height : innerHeight, tope = sala.querySelector('.cru-barra').getBoundingClientRect().bottom + 8;
+      b = el.getBoundingClientRect(); if (b.top < tope || b.bottom > alto - 12) scrollBy(0, b.top - (tope + (alto - tope) * .35)); }
   }
   function pon(k, v){ var x = celdas[k]; x.val = v; x.txt.nodeValue = v; x.el.classList.remove('mal', 'ok'); guard[k] = v; if (!v) delete guard[k]; try{ localStorage.setItem('ctc-crucigrama', JSON.stringify(guard)); }catch(e){} }
   function revisaHechas(){
@@ -20961,10 +20971,10 @@ body.sala-abierta .esc-r,body.sala-abierta .hel,body.sala-abierta .hel-rot,body.
   function victoria(){ [523, 659, 784, 1047, 1319].forEach(function(f, i){ tono(f, .3, 'triangle', .05, i * .09); }); }
   /* confeti sobre el panel cuando gana */
   function fiesta(caja){
-    if (quieto) return; var c = el('canvas', 'pz-fiesta'); caja.appendChild(c); var W = c.width = caja.offsetWidth, H = c.height = caja.offsetHeight, g = c.getContext('2d'), ps = [], col = ['#FF4F6B', '#FFD35A', '#5BE38F', '#5AD3FF', '#FFFFFF', '#B27BFF'];
+    if (quieto) return; var c = el('canvas', 'pz-fiesta'); caja.appendChild(c); var W = c.width = caja.offsetWidth, H = c.height = caja.offsetHeight, g = c.getContext('2d'), ps = [], col = ['#FFE7A8', '#FFD27A', '#FFFFFF', '#F2C14E', '#FFF3D0', '#E8B65A'];
     for (var i = 0; i < 140; i++) ps.push({ x:W / 2 + (Math.random() - .5) * 80, y:H * .45, vx:(Math.random() - .5) * 900, vy:-Math.random() * 800 - 200, r:Math.random() * 5 + 3, c:col[i % 6], a:Math.random() * 6, va:(Math.random() - .5) * 14 });
     var t0 = 0; (function cae(ms){ if (!t0) t0 = ms; var dt = 1 / 60, vivo = ms - t0 < 2600; g.clearRect(0, 0, W, H);
-      ps.forEach(function(p){ p.vy += 900 * dt; p.vx *= .99; p.x += p.vx * dt; p.y += p.vy * dt; p.a += p.va * dt; g.save(); g.translate(p.x, p.y); g.rotate(p.a); g.fillStyle = p.c; g.globalAlpha = Math.max(0, 1 - (ms - t0) / 2600); g.fillRect(-p.r, -p.r / 2, p.r * 2, p.r); g.restore(); });
+      ps.forEach(function(p){ p.vy += 900 * dt; p.vx *= .99; p.x += p.vx * dt; p.y += p.vy * dt; p.a += p.va * dt; g.save(); g.translate(p.x, p.y); g.rotate(p.a); g.fillStyle = p.c; g.globalAlpha = Math.max(0, 1 - (ms - t0) / 2600); g.beginPath(); g.arc(0, 0, p.r * .55, 0, 6.2832); g.fill(); g.restore(); });
       if (vivo) RAF(cae); else c.remove(); })(0);
   }
   function cabecera(caja, chico, titulo, texto, stats){
@@ -21253,6 +21263,22 @@ body.sala-abierta .esc-r,body.sala-abierta .hel,body.sala-abierta .hel-rot,body.
   .cru-grid{--cs:34px !important}
   .cru-listas li{font-size:17px}
 }
+/* cel: lupa de los tableros. Con letras grandes el tablero no cabe; con "Ver el tablero completo" se ve entero
+   y al tocar una zona vuelve a las letras grandes justo ahí */
+.lupa-btn{display:none}
+@media(max-width:760px){
+  .lupa-btn{display:flex;align-items:center;justify-content:center;gap:8px;width:100%;margin:0 0 10px;padding:11px 14px;border-radius:12px;border:1px solid #C9B48E;background:#FFF8E6;color:#3A2414;font-family:var(--cond);font-weight:800;font-size:14px;letter-spacing:.1em;text-transform:uppercase;cursor:pointer}
+  .lupa-btn.todo{background:#1A3E8C;border-color:#1A3E8C;color:#fff}
+  .cru-zona.lupa-todo{overflow:hidden}
+  .cru-zona.lupa-todo .cru-grid{--cs:var(--cs-todo,13px) !important}
+  .cru-zona.lupa-todo .cru-c.l small{display:none}
+  .sopa-board.lupa-todo{overflow:hidden}
+  .sopa-board.lupa-todo .sopa-cells{min-width:0 !important;gap:1px !important;padding:3px !important}
+  .sopa-board.lupa-todo .sopa-cells button{font-size:9.5px !important;border-radius:2px !important}
+  .sopa-board.lupa-todo::after{content:'Toque la zona que quiere ver de cerca.'}
+  .lupa-todo{cursor:zoom-in}
+  .cru-barra{top:114px !important}   /* debajo de la guirnalda de bombillos de arriba (no se monta sobre la pista) */
+}
 </style>
 <script id="ed3-vida">
 (function(){
@@ -21389,6 +21415,45 @@ body.sala-abierta .esc-r,body.sala-abierta .hel,body.sala-abierta .hel-rot,body.
       Array.prototype.forEach.call(filas, function(f, i){ if (f.querySelectorAll('.pal-c.v').length === 5) ganada = i; });
       if (ganada >= 0 && !palT2.__fiesta){ palT2.__fiesta = 1; setTimeout(function(){ grande(ganada <= 2 ? '¡Genio!' : '¡Adivinó!', 'rgba(33,163,102,.3)'); fuegos(ganada <= 2 ? 10 : 6, 2200); fanfarria(); vib([40, 30, 40, 30, 90]); }, 1300); }
       if (ganada < 0) palT2.__fiesta = 0; }).observe(palT2, { subtree:true, attributes:true, attributeFilter:['class'] });
+  /* ---------- cel: lupa de los tableros (crucigrama y sopa de letras) ---------- */
+  (function(){
+    if (!(window.matchMedia && matchMedia('(max-width:760px)').matches)) return;
+    function lupa(zona, celdas, alAcercar){
+      if (!zona || zona.querySelector('.lupa-btn')) return;
+      var btn = document.createElement('button'); btn.type = 'button'; btn.className = 'lupa-btn';
+      zona.parentNode.insertBefore(btn, zona);
+      function rotulo(){ var t = zona.classList.contains('lupa-todo'); btn.classList.toggle('todo', t); btn.textContent = t ? '🔍 Volver a las letras grandes' : '⤢ Ver el tablero completo'; }
+      function centra(el){ if (!el) return; var b = el.getBoundingClientRect(), z = zona.getBoundingClientRect();
+        zona.scrollLeft += b.left + b.width / 2 - (z.left + z.width / 2); b = el.getBoundingClientRect();
+        scrollTo({ top:pageYOffset + b.top - innerHeight * .42, behavior:'auto' }); }
+      function pon(todo, el){
+        if (todo && alAcercar.ancho) alAcercar.ancho();
+        zona.classList.toggle('lupa-todo', todo); rotulo();
+        if (todo){ zona.scrollLeft = 0; var r = zona.getBoundingClientRect(); if (r.top < 70 || r.top > innerHeight * .5) scrollTo({ top:pageYOffset + r.top - 120, behavior:'auto' }); }
+        else centra(el);
+      }
+      btn.addEventListener('click', function(){ var t = !zona.classList.contains('lupa-todo'); var ref = null;
+        if (!t){ var z = zona.getBoundingClientRect(); ref = document.elementFromPoint(z.left + z.width / 2, Math.min(innerHeight - 10, Math.max(z.top + 10, innerHeight / 2))); if (ref && !celdas(ref)) ref = null; }
+        pon(t, ref); });
+      /* en la vista completa, el toque no juega: acerca esa zona (en el crucigrama además elige la casilla) */
+      zona.addEventListener('pointerdown', function(e){
+        if (!zona.classList.contains('lupa-todo')) return;
+        var el = celdas(e.target); if (!el) return;
+        e.stopPropagation(); e.preventDefault(); traga = performance.now() + 700;
+        pon(false, el);
+        if (alAcercar.juega) setTimeout(function(){ el.click(); }, 30);   /* el crucigrama además elige esa casilla */
+      }, true);
+      var traga = 0;   /* el clic que sigue al toque de acercar no cuenta (el dedo ya quedó sobre otra casilla) */
+      zona.addEventListener('click', function(e){ if (e.isTrusted && performance.now() < traga){ traga = 0; e.stopPropagation(); e.preventDefault(); } }, true);
+      rotulo();
+    }
+    var cz = document.querySelector('#juegos .cru-zona'), cg = cz && cz.querySelector('.cru-grid');
+    if (cz && cg) lupa(cz, function(t){ return t && t.closest ? t.closest('.cru-c') : null; }, { juega:true, ancho:function(){
+      var m = /repeat\((\d+)/.exec(cg.style.gridTemplateColumns || ''), n = m ? +m[1] : 25;
+      cz.style.setProperty('--cs-todo', Math.max(10, Math.floor((cz.clientWidth - 2) / n)) + 'px'); } });
+    var sb = document.querySelector('.sopa-board');
+    if (sb) lupa(sb, function(t){ return t && t.parentNode && t.parentNode.classList && t.parentNode.classList.contains('sopa-cells') ? t : null; }, { juega:false });
+  })();
 })();
 </script>
 
@@ -22255,6 +22320,11 @@ body.sala-abierta .esc-r,body.sala-abierta .hel,body.sala-abierta .hel-rot,body.
 .pb-pista{position:absolute;left:50%;bottom:18px;transform:translateX(-50%);font-family:var(--cond);font-size:12px;letter-spacing:.3em;text-transform:uppercase;color:rgba(255,236,190,.75);transition:opacity .5s;pointer-events:none;white-space:nowrap;z-index:3}
 .pb-chispas{position:absolute;inset:0;width:100%;height:100%;pointer-events:none;z-index:2}
 @media(max-width:760px){ .pb-ficha{padding:11px 14px 12px;bottom:12px} .pb-ficha p{font-size:14px} .pb-ficha h3{font-size:24px} .pb-hoy{font-size:12px;white-space:normal;max-width:88vw;text-align:center} .pb-busca{margin:4px 12px 18px} .pb-busca input{font-size:17px} }
+@media(max-width:760px){ .pb-final{top:auto;bottom:clamp(40px,9vh,90px)}
+  /* cel: menos trabajo para la tarjeta de video en cada cuadro (sombras que cambian, mezcla de color 'screen') */
+  .pb-capa .pb-sombra,.pb-cs,.pb-gutter{display:none}
+  .pb-oro{mix-blend-mode:normal;background:radial-gradient(55% 45% at 50% 40%,rgba(255,214,120,.32),rgba(255,170,60,.08) 50%,rgba(0,0,0,0) 75%)}
+  .pb-noche::after{display:none} }
 @media(max-width:760px){ body.en-pesebre .interruptor,body.en-pesebre .it-son,body.en-pesebre .vi-arriba{opacity:0 !important;pointer-events:none !important} }
 @media(prefers-reduced-motion:reduce){ .pb-vj{height:auto} .pb-escena{position:relative;height:88vh} }
 </style>
@@ -22311,7 +22381,7 @@ body.sala-abierta .esc-r,body.sala-abierta .hel,body.sala-abierta .hel-rot,body.
   var U = 40, CY = 400;
   function mide(){ var w = innerWidth, hh = innerHeight;
     var arriba = cel ? 92 : 92, abajo = cel ? 260 : 170;
-    U = Math.max(14, Math.min(w * (cel ? 1.12 : .9) / 17, (hh - arriba - abajo) / 12.2));
+    U = Math.max(14, Math.min(w * (cel ? .84 : .9) / 17, (hh - arriba - abajo) / 12.2));   /* cel: el libro abierto (con las láminas de adelante, que se ven más grandes) cabe entero */
     var sobra = Math.max(0, (hh - arriba - abajo - 12.2 * U) * (cel ? .62 : .45));
     esc_.style.setProperty('--u', U.toFixed(2) + 'px'); CY = Math.round(arriba + sobra + 9.6 * U); esc_.style.setProperty('--cy', CY + 'px'); esc_.style.setProperty('--ly', Math.round(CY - 4.2 * U) + 'px');
     var LK = cel ? .45 : .6; lienzo.width = Math.round(esc_.clientWidth * LK); lienzo.height = Math.round(esc_.clientHeight * LK); lg.setTransform(LK, 0, 0, LK, 0, 0); ult = ''; }
@@ -22339,7 +22409,7 @@ body.sala-abierta .esc-r,body.sala-abierta .hel,body.sala-abierta .hel-rot,body.
   var HT = textoHoy(); hoyB.textContent = HT.t;
   setInterval(function(){ if (!document.hidden && vis){ HT = textoHoy(); hoyB.textContent = HT.t; } }, 30000);
   /* ---------- la ficha de cada día ---------- */
-  var diaVisto = -1;
+  var diaVisto = -1, tSello = 0;
   function fichaDe(k){
     if (k === diaVisto) return; diaVisto = k;
     if (k < 0){ ficha.classList.remove('ver'); return; }
@@ -22347,7 +22417,7 @@ body.sala-abierta .esc-r,body.sala-abierta .hel,body.sala-abierta .hel-rot,body.
     ficha.innerHTML = '<div class="pf-cab"><b>Día ' + (k + 1) + '</b><span>' + DIAS[k] + ' ' + (16 + k) + ' de diciembre</span></div><h3>' + esc(D[1]) + '</h3>' +
       (D[3] ? '<p><b>Ofrecen</b>' + esc(D[3]) + '</p>' : '<p><b>' + esc(D[4] || '') + '</b></p>') + '<p class="pf-lugar">8:00 a.m. · Segundo piso del edificio administrativo</p>';
     ficha.classList.add('ver'); faroles.forEach(function(f, j){ f.classList.toggle('sel', j === k); });
-    if (window.ctcNovenaMuestra) window.ctcNovenaMuestra(k);
+    clearTimeout(tSello); if (window.ctcNovenaMuestra) tSello = setTimeout(function(){ window.ctcNovenaMuestra(k); }, 450);
   }
   /* ---------- chispas y campanita ---------- */
   var chispas = [], sucio = false;
@@ -22433,7 +22503,7 @@ body.sala-abierta .esc-r,body.sala-abierta .hel,body.sala-abierta .hel-rot,body.
     for (var fd = 0; fd < 9; fd++) (function(fd){ una('f' + fd, P0 + fd * PD, P0 + (fd + 1) * PD, function(){ sonFarol(fd, false); }); })(fd);
     una('fin', .88, .995, function(){ sonFinal(); sueltaPolvo(cel ? 40 : 80, true); });
     qAnt = q;
-    var rx = -58 + (cel ? 38 : 44) * abre + my * 6, ry = mx * 10, zoom = 1 + .1 * suave(tramo(q, .86, .97));
+    var rx = -58 + (cel ? 38 : 44) * abre + my * 6, ry = mx * 10, zoom = 1 + (cel ? .04 : .1) * suave(tramo(q, .86, .97));
     var clave = q.toFixed(4) + '|' + mx.toFixed(3) + '|' + my.toFixed(3) + '|' + U;
     if (clave !== ult){ ult = clave;
       libro.style.transform = 'scale(' + zoom.toFixed(4) + ') rotateX(' + rx.toFixed(2) + 'deg) rotateY(' + ry.toFixed(2) + 'deg) translate3d(0,' + (U * 1.6 * (1 - abre)).toFixed(1) + 'px,' + (-U * 4.5).toFixed(1) + 'px)';
@@ -22442,7 +22512,7 @@ body.sala-abierta .esc-r,body.sala-abierta .hel,body.sala-abierta .hel-rot,body.
         var s = resorte(tramo(q, .1 + c[4] * .3, .1 + c[4] * .3 + .12)), a = -90 + 90 * s;
         capas[i].style.transform = 'translateZ(' + (c[3] * U).toFixed(1) + 'px) rotateX(' + a.toFixed(2) + 'deg)';
         capas[i].style.opacity = tramo(s, 0, .12).toFixed(3);
-        sombras[i].style.opacity = (.55 * (1 - Math.min(1, s))).toFixed(3); cs[i].style.opacity = Math.min(1, s).toFixed(3);
+        if (!cel){ sombras[i].style.opacity = (.55 * (1 - Math.min(1, s))).toFixed(3); cs[i].style.opacity = Math.min(1, s).toFixed(3); }
       });
       /* la estrella: aparece, recorre el cielo noche a noche y al final baja sobre el pesebre */
       var dias = (q - P0) / PD, ea = tramo(q, .3, .38), baja = suave(tramo(q, .86, .95));
@@ -22450,7 +22520,7 @@ body.sala-abierta .esc-r,body.sala-abierta .hel,body.sala-abierta .hel-rot,body.
       ex = ex * (1 - baja); ey = ey * (1 - baja) + (-5.35) * baja;
       astro.style.opacity = ea.toFixed(3);
       astro.style.transform = 'translate3d(' + (ex * U).toFixed(1) + 'px,' + (ey * U).toFixed(1) + 'px,' + (.35 * U).toFixed(1) + 'px) scale(' + (1 + .5 * baja).toFixed(3) + ')';
-      oro.style.opacity = (.9 * baja).toFixed(3); gutter.style.opacity = abre.toFixed(3);
+      oro.style.opacity = (.9 * baja).toFixed(3); if (!cel) gutter.style.opacity = abre.toFixed(3);
       var ol = Math.min(1, .95 * Math.sin(Math.PI * Math.min(1, abre * 1.1)) + .25 * abre + .4 * baja);
       luzL.style.opacity = ol.toFixed(3); luzL.style.visibility = ol < .02 ? 'hidden' : ''; oro.style.visibility = baja < .01 ? 'hidden' : '';
       tapaEl.style.visibility = abre > .97 ? 'hidden' : '';   /* abierto, la tapa queda detrás de la hoja: no se dibuja */
@@ -22463,7 +22533,7 @@ body.sala-abierta .esc-r,body.sala-abierta .hel,body.sala-abierta .hel-rot,body.
     if (fijo < 0) fichaDe(activo >= 0 ? activo : -1);
     if (fin.classList.contains('ver') !== (q >= .9)) fin.classList.toggle('ver', q >= .9);
     var verHoy = q > .2 && q < .88 && diaVisto < 0; if (hoyB.classList.contains('ver') !== verHoy) hoyB.classList.toggle('ver', verHoy);
-    pista.style.opacity = q < .04 ? 1 : 0;
+    var pv = q < .04 ? '1' : '0'; if (pista.style.opacity !== pv) pista.style.opacity = pv;
     /* chispas */
     if (abiertoYa && !quieto && !cel && polvo.length < 28 && t - tPolvo > 180){ tPolvo = t; sueltaPolvo(1, false); }
     if (chispas.length || polvo.length || sucio){ sucio = chispas.length + polvo.length > 0;
